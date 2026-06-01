@@ -25,6 +25,36 @@ const DOCTORS = [
     specialty: "Pulmonary and Critical Care Medicine",
     image: "/expert/e4.svg",
   },
+  {
+    name: "Asim Siddique, MD, MBA",
+    specialty: "Pulmonary and Critical Care Medicine",
+    image: "/expert/doc6.webp",
+  },
+  {
+    name: "Ali Omranian, MD",
+    specialty: "Critical Care Medicine",
+    image: "/expert/doc7.webp",
+  },
+  {
+    name: "Christopher Morgan, MD",
+    specialty: "Pulmonary and Critical Care Medicine",
+    image: "/expert/doc8.webp",
+  },
+  {
+    name: "Jairo Barrantes Perez, MD",
+    specialty: "Pulmonary and Critical Care Medicine",
+    image: "/expert/doc9.webp",
+  },
+  {
+    name: "Helina Wakwaya, MD",
+    specialty: "Pulmonary and Critical Care Medicine",
+    image: "/expert/doc10.webp",
+  },
+  {
+    name: "Ryan Smart, MD, DMD",
+    specialty: "Oral Maxillofacial Surgery",
+    image: "/expert/doc11.webp",
+  },
 ];
 
 function DoctorCard({ name, specialty, image }: { name: string; specialty: string; image: string }) {
