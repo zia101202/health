@@ -4,7 +4,8 @@ const HOW_STEPS = [
   {
     step: "1. Choose a physician advisor",
     desc: "Browse doctor profiles and specialties to find your perfect match.",
-    image: "/videoCall/v1.svg",
+    image: "/videoCall/v1.png",
+    objectPosition: "center",
   },
   {
     step: "2. Book a session",
@@ -31,7 +32,7 @@ export default function HowItWorks() {
           Four simple steps to get <span className="text-[#3260ec]">physician guidance</span>
         </h2>
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8 justify-items-center lg:justify-items-stretch">
-          {HOW_STEPS.map(({ step, desc, image }) => (
+          {HOW_STEPS.map(({ step, desc, image, objectPosition }) => (
             <div key={step} className="flex flex-col gap-4 sm:gap-5 w-full sm:max-w-[321px] lg:max-w-none lg:min-w-[321px]">
               <Image
                 src={image}
@@ -39,6 +40,7 @@ export default function HowItWorks() {
                 width={321}
                 height={354}
                 className="w-full aspect-[321/354] sm:max-w-[321px] lg:w-[321px] lg:min-w-[321px] lg:h-[354px] shrink-0 select-none object-cover rounded-[20px] mx-auto lg:mx-0"
+                style={objectPosition ? { objectPosition } : undefined}
                 sizes="(max-width: 640px) 100vw, 321px"
               />
               <div>

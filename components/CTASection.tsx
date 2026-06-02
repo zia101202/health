@@ -26,7 +26,7 @@ export default function CTASection() {
           className="text-white/90 font-['Geist',sans-serif] font-normal text-[15px] sm:text-[17px] md:text-[20px] leading-[24px] sm:leading-[28px] md:leading-[31px] text-center w-full max-w-[900px]"
           style={{ letterSpacing: '0%' }}
         >
-          Book a paid hourly video advisory session with a physician who can help your family understand medical
+          Book a paid hourly  session with a physician who can help your family understand medical
           information, prepare better questions, and navigate the next conversation with more confidence.
         </p>
 

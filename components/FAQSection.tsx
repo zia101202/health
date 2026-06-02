@@ -9,11 +9,11 @@ const FAQS = [
   },
   {
     q: "Can the physician diagnose me or my family member?",
-    a: "No. Physicians provide medical insights, guidance, and recommendations to help you better understand your health concerns and available options. They can also help you navigate the U.S. healthcare system, understand specialist referrals, evaluate treatment recommendations, and prepare for conversations with your healthcare providers. This service does not provide formal diagnoses.",
+    a: "No. Consultant provide medical insights, guidance, and recommendations to help you better understand your health concerns and available options. They can also help you navigate the U.S. healthcare system, understand specialist referrals, evaluate treatment recommendations, and prepare for conversations with your healthcare providers. This service does not provide formal diagnoses.",
   },
   {
     q: "Can the physician prescribe medication or change a treatment plan?",
-    a: "No. Physicians do not prescribe medications, refill prescriptions, order tests, or directly manage treatment plans through this service. They can offer expert guidance, recommendations, and second-opinion perspectives to help you make more informed healthcare decisions.",
+    a: "No. Consultant do not prescribe medications, refill prescriptions, order tests, or directly manage treatment plans through this service. They can offer expert guidance, recommendations, and second-opinion perspectives to help you make more informed healthcare decisions.",
   },
   {
     q: "How is the service paid?",
@@ -25,7 +25,7 @@ const FAQS = [
   },
   {
     q: "What should I prepare before the call?",
-    a: "Have a summary of your concerns, current medications, recent test results, and any questions you'd like answered. The more information you provide, the more valuable your consultation will be.",
+    a: "Have a summary of your concerns, and any questions you'd like answered. The more information you provide, the more valuable your consultation will be.",
   },
 ];
 

@@ -71,7 +71,7 @@ export default function HeroSection() {
             },
             {
               icon: "/h2.png",
-              title: "Video-based",
+              title: "Remote sessions",
               desc: "Meet privately by video call from wherever your family is located",
             },
             {
