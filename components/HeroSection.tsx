@@ -72,7 +72,7 @@ export default function HeroSection() {
             {
               icon: "/h2.png",
               title: "Remote sessions",
-              desc: "Meet privately by video call from wherever your family is located",
+              desc: "Meet privately by video or phone call from wherever your family is located",
             },
             {
               icon: "/h3.png",
