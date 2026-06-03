@@ -1,5 +1,5 @@
 import Image from "next/image";
-
+//update gitube graph
 const HOW_STEPS = [
   {
     step: "1. Choose a physician advisor",
