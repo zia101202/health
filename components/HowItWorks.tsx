@@ -39,9 +39,8 @@ export default function HowItWorks() {
                 <Image
                   src={image}
                   alt={step}
-                  width={321}
-                  height={354}
-                  className="w-full h-full shrink-0 select-none object-cover"
+                  fill
+                  className="shrink-0 select-none object-cover"
                   style={objectPosition ? { objectPosition } : undefined}
                   sizes="(max-width: 640px) 100vw, 321px"
                 />
