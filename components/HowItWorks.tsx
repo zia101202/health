@@ -6,7 +6,7 @@ const HOW_STEPS = [
     desc: "Browse doctor profiles and specialties to find your perfect match.",
     image: "/videoCall/v1.png",
     objectPosition: "center 15%",
-    overlay: { name: "Sergio E. Trevino", specialty: "Orthopedic Surgery" },
+    overlay: { name: "Sergio E. Trevino", specialty: "Critical Care Specialist" },
   },
   {
     step: "2. Book a session",
@@ -51,7 +51,7 @@ export default function HowItWorks() {
                   >
                     <div className="flex flex-col min-w-0">
                       <span className="text-white font-semibold text-[14px] sm:text-[16px] leading-tight truncate">{overlay.name}</span>
-                      <span className="text-white/70 text-[11px] sm:text-[13px] leading-tight mt-0.5">{overlay.specialty}</span>
+                      <span className="text-white/70 text-[8px] sm:text-[11px] leading-tight mt-0.5">{overlay.specialty}</span>
                     </div>
                     <div className="flex items-center gap-1.5 bg-[#3260ec] rounded-full px-3 py-1.5 shrink-0">
                       <svg width="14" height="14" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
