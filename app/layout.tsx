@@ -1,5 +1,9 @@
 import type { Metadata } from "next";
 import { Hanken_Grotesk, Geist_Mono, Inter } from "next/font/google";
+import {
+  GoogleTagManagerBody,
+  GoogleTagManagerHead,
+} from "@/components/GoogleTagManager";
 import "./globals.css";
 
 const hankenGrotesk = Hanken_Grotesk({
@@ -86,7 +90,13 @@ export default function RootLayout({
       lang="en"
       className={`${hankenGrotesk.variable} ${inter.variable} ${geistMono.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col">{children}</body>
+      <head>
+        <GoogleTagManagerHead />
+      </head>
+      <body className="min-h-full flex flex-col">
+        <GoogleTagManagerBody />
+        {children}
+      </body>
     </html>
   );
 }
